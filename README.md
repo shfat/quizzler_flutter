@@ -1,12 +1,12 @@
-# 📱 Quizzler - True/False Quiz App
+# Quizzler - True/False Quiz App
 
 A modern, interactive True/False quiz application built with Flutter. Test your knowledge with interesting facts while tracking your performance with real-time visual feedback.
 
-## 🎯 Project Overview
+## Project Overview
 
 This is a practice project demonstrating core Flutter concepts including state management, custom classes, and interactive UI components. The app presents a series of True/False questions, tracks user answers visually, and provides detailed performance statistics upon completion.
 
-## ✨ Features
+## Features
 
 - **13 Engaging Questions** - Interesting facts ranging from science to geography
 - **Real-time Visual Feedback** - Green checkmarks for correct answers, red crosses for incorrect ones
@@ -15,7 +15,7 @@ This is a practice project demonstrating core Flutter concepts including state m
 - **Restart Functionality** - Complete reset to play again
 - **Modern UI** - Clean dark-themed interface with responsive buttons
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 lib/
@@ -24,7 +24,7 @@ lib/
 └── question.dart       # Question data model
 ```
 
-## 📱 How to Play
+## How to Play
 1. Read the question displayed on screen
 2. Click **TRUE** if you believe the statement is correct
 3. Click **FALSE** if you believe the statement is incorrect
@@ -37,7 +37,7 @@ lib/
 6. Click **RESTART** to play again
 
 
-## 🛠️ Technologies & Concepts Used
+## Technologies & Concepts Used
 
 ### Flutter & Dart
 - **StatefulWidget** - Dynamic UI updates for score tracking
